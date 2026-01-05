@@ -36,6 +36,37 @@ This table shows **4,788 DjVu files** stored in tarball archives. Each row is on
 # WikiImages browser
 <img width="1345" height="289" alt="grafik" src="https://github.com/user-attachments/assets/0aa36807-1493-440b-8eb5-16d4dad4b263" />
 
+This view **queries the configure MediaWiki wikis in real-time** to fetch DjVu file metadata directly from their API. It's different from the tarballs archive view.
+
+## Top Controls
+
+| Control | Purpose | Example |
+|---------|---------|---------|
+| **Wiki dropdown** | Select which MediaWiki site to query | `https://wiki.genealogy.net` |
+| **Limit dropdown** | Max number of results to fetch | `100` |
+| **🔄 Refresh button** | Re-fetch data from the API | Click to reload |
+
+## Status Bar
+```
+Fetching from MediaWiki 200/100
+```
+- **200** = Total DjVu files fetched from the wiki
+- **/100** = Limited to 100 results (based on "Limit" setting)
+
+## Table Columns
+
+| Column | What It Shows | Example |
+|--------|---------------|---------|
+| # | Row number | 1, 2, 3 |
+| Wiki | Link to original wiki page | Blue filename link |
+| New | Link to open in new window | Same filename |
+| Tarball | Link to tarball location | Same filename |
+| Debug | 🔍 Inspect file metadata | Magnifying glass icon |
+| Size | File size in bytes | 5489, 838675 |
+| Pages | Number of pages | 1 |
+| Timestamp | When file was **uploaded to wiki** | 2007-12-21T16:50:55Z |
+| User | Wiki username who uploaded | VoDe1963, MLCarl3 |
+
 # DjvuDebug view
 
 
