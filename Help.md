@@ -117,6 +117,8 @@ Fetching from MediaWiki 200/100
 | User | Wiki username who uploaded | VoDe1963, MLCarl3 |
 
 ## DjvuDebug view
+<img width="907" height="564" alt="grafik" src="https://github.com/user-attachments/assets/699d768c-243e-4bf1-b38c-781ceb8bd978" />
+
 ### Bundling
 
 ## Configuration 
