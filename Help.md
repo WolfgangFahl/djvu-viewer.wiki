@@ -83,6 +83,11 @@ This table shows **4,788 DjVu files** stored in tarball archives. Each row is on
 - **Click 🔍 (Debug)** → See detailed file information
 - **Sort columns** → Click column headers with ▼ arrows
 
+### Filter
+<img width="164" height="117" alt="grafik" src="https://github.com/user-attachments/assets/c5216f12-0c2d-446d-b56b-4352647d4735" />
+Specify [AG-Grid filter options](https://www.ag-grid.com/javascript-data-grid/filtering/)
+
+
 ## WikiImages browser
 <img width="1345" height="289" alt="grafik" src="https://github.com/user-attachments/assets/0aa36807-1493-440b-8eb5-16d4dad4b263" />
 
