@@ -84,6 +84,7 @@ Diese Tabelle zeigt **4.788 DjVu-Dateien**, die in Tarball-Archiven gespeichert 
 
 ### Filter
 <img width="164" height="117" alt="grafik" src="https://github.com/user-attachments/assets/c5216f12-0c2d-446d-b56b-4352647d4735" />
+
 Eingabe von [AG-Grid Filter Optionen](https://www.ag-grid.com/javascript-data-grid/filtering/)
 
 ## WikiImages-Browser
