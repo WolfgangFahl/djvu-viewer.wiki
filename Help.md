@@ -26,8 +26,8 @@
 
 # DjVu Mediawiki issue
 <img width="600" height="121" alt="grafik" src="https://github.com/user-attachments/assets/5c407caf-ba68-42b1-8196-cf5c9a8696ba" />
-see 
-[Wikimedia phabricator #T301291](https://phabricator.wikimedia.org/T301291#11490928)
+
+see [Wikimedia phabricator #T301291](https://phabricator.wikimedia.org/T301291#11490928)
 
 # DjVu catalog
 ## Menu
