@@ -1,1 +1,2 @@
-Welcome to the djvu-viewer wiki!
+# Help
+[Help](Help)
