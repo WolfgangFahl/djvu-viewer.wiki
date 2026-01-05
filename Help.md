@@ -7,9 +7,33 @@
 
 # Menu
 <img width="1263" height="69" alt="grafik" src="https://github.com/user-attachments/assets/6ca9ec53-d3e9-4026-9fb3-1867ef935c6f" />
-# Tarball browser
-# WikiImages browser
-# DjvuDebug view
+#Tarball browser
+<img width="1743" height="366" alt="grafik" src="https://github.com/user-attachments/assets/a4eff02e-7089-4442-a5bd-48eff20672f6" />
+
+This table shows **4,788 DjVu files** stored in tarball archives. Each row is one document.
+
+## Column Reference
+
+| Column | What It Shows | Example |
+|--------|---------------|---------|
+| # | Row number | 1, 2, 3... |
+| Wiki | Link to original wiki page | Blue clickable filename |
+| New | Link to view in new window | Same filename |
+| Tarball | Link to tarball location | Same filename |
+| Debug | Magnifying glass = inspect file metadata | 🔍 |
+| Filesize | Individual file size (bytes) | 6256607 = ~6MB |
+| Pages | Number of pages in document | 1 |
+| Date | When file was created | 2017-04-01 |
+| Bundled | ✓ = bundled DjVu, blank = indexed | ✓ or empty |
+| Tar_size | Size of the tarball containing this file | 70461440 = ~70MB |
+| Tar_date | When tarball was created | 2025-02-28 |
+
+- **Click any blue link** → View/download the DjVu file
+- **Click 🔍 (Debug)** → See detailed file information
+- **Sort columns** → Click column headers with ▼ arrows
+
+#WikiImages browser
+#DjvuDebug view
 
 
 # Configuration 
