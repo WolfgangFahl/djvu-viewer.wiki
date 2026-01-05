@@ -7,7 +7,8 @@
 
 # Menu
 <img width="1263" height="69" alt="grafik" src="https://github.com/user-attachments/assets/6ca9ec53-d3e9-4026-9fb3-1867ef935c6f" />
-#Tarball browser
+
+# Tarball browser
 <img width="1743" height="366" alt="grafik" src="https://github.com/user-attachments/assets/a4eff02e-7089-4442-a5bd-48eff20672f6" />
 
 This table shows **4,788 DjVu files** stored in tarball archives. Each row is one document.
@@ -32,8 +33,10 @@ This table shows **4,788 DjVu files** stored in tarball archives. Each row is on
 - **Click 🔍 (Debug)** → See detailed file information
 - **Sort columns** → Click column headers with ▼ arrows
 
-#WikiImages browser
-#DjvuDebug view
+# WikiImages browser
+<img width="1345" height="289" alt="grafik" src="https://github.com/user-attachments/assets/0aa36807-1493-440b-8eb5-16d4dad4b263" />
+
+# DjvuDebug view
 
 
 # Configuration 
