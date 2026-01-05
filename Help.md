@@ -8,6 +8,22 @@
 # DjVu viewer
 <img width="1157" height="558" alt="grafik" src="https://github.com/user-attachments/assets/e621af73-2f7f-408b-b165-18743445bf35" />
 
+## Navigation Controls 
+
+| Icon | Function | Description |
+|------|----------|-------------|
+| ⬅️ | **Return** | Go back to wiki|
+| ⏮️ | **First Page** | Jump to page 1 |
+| ⏪ | **Previous 10 Pages** | Skip backward quickly |
+| ◀️ | **Previous Page** | Go back one page |
+| `1 ▼ / 39` | **Page Selector** | Current page dropdown (page 1 of 39 total) |
+| ▶️ | **Next Page** | Advance one page |
+| ⏩ | **Next 10 Pages** | Skip forward quickly |
+| ⏭️ | **Last Page** | Jump to page 39 |
+| ⬇️ | **Download page** | Download the current document png |
+| 📦 | **Download package** | Download the complete tar/zip file|
+| ❓ | **Help** | Open documentation/guide |
+
 # DjVu Mediawiki issue
 <img width="600" height="121" alt="grafik" src="https://github.com/user-attachments/assets/5c407caf-ba68-42b1-8196-cf5c9a8696ba" />
 
