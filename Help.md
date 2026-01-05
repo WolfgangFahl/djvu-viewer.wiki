@@ -9,6 +9,22 @@
 ## anyonymous
 <img width="1065" height="57" alt="grafik" src="https://github.com/user-attachments/assets/ef8ba364-7399-4b68-a746-d939f27b651f" />
 
+## Menu Items (Left to Right)
+
+| Icon | Label | Purpose |
+|------|-------|---------|
+| ☰ | *(Menu)* | Toggle sidebar or mobile menu |
+| 🏠 | **HOME** | Return to main dashboard |
+| ⚙️ | **SETTINGS** | Configure app preferences and options |
+| 👤 | **?** | User account menu or login status |
+| 📋 | **DJVU TARBALLS** | Browse/download compressed DjVu archives |
+| 🖼️ | **DJVU WIKI IMAGES** | Online fetch DjVu image file list from wiki  |
+| ⚙️ | **GITHUB** | Link to source code repository |
+| 💬 | **CHAT** | Participate in chat/discussion |
+| ❓ | **HELP** | Open this help documentation |
+| ℹ️ | **ABOUT** | App version and more links |
+
+
 ## logged in 
 <img width="1271" height="63" alt="grafik" src="https://github.com/user-attachments/assets/b49811d0-ee51-4b14-b466-5c86f4ad099c" />
 
