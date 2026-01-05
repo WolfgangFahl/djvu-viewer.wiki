@@ -68,8 +68,8 @@ Diese Tabelle zeigt **4.788 DjVu-Dateien**, die in Tarball-Archiven gespeichert 
 |--------|---------------|---------|
 | # | Zeilennummer | 1, 2, 3... |
 | Wiki | Link zur ursprünglichen Wiki-Seite | Blauer, anklickbarer Dateiname |
-| New | Link zur Anzeige in neuem Fenster | Gleicher Dateiname |
-| Tarball | Link zum Speicherort des Tarballs | Gleicher Dateiname |
+| New | Link zur zum Migrations-Wiki | Gleicher Dateiname |
+| Tarball | Link zum DjVu-Viewer | Gleicher Dateiname |
 | Debug | Lupe = Dateimetadaten untersuchen | 🔍 |
 | Filesize | Einzeldateigröße (Bytes) | 6256607 = ~6MB |
 | Pages | Anzahl der Seiten im Dokument | 1 |
