@@ -6,6 +6,7 @@
 - [DjVu catalog and Viewer](https://wiki.bitplan.com/index.php/djvu-viewer)
 
 # DjVu viewer
+<img width="1157" height="558" alt="grafik" src="https://github.com/user-attachments/assets/e621af73-2f7f-408b-b165-18743445bf35" />
 
 # DjVu Mediawiki issue
 <img width="600" height="121" alt="grafik" src="https://github.com/user-attachments/assets/5c407caf-ba68-42b1-8196-cf5c9a8696ba" />
