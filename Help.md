@@ -118,8 +118,67 @@ Fetching from MediaWiki 200/100
 
 ## DjvuDebug view
 <img width="907" height="564" alt="grafik" src="https://github.com/user-attachments/assets/699d768c-243e-4bf1-b38c-781ceb8bd978" />
+The `DjVuDebug` interface provides a control panel for diagnosing and fixing DjVu file issues on MediaWiki installations, specifically addressing the "0x0 pixels" or missing thumbnail errors caused by unbundled (indirect/indexed) files.
+### Bundle Button (Archive Icon)
+The **Bundle** button 
+<img width="49" height="33" alt="grafik" src="https://github.com/user-attachments/assets/13aa2214-0d65-4c5d-9537-b31830f85eaf" />
+is the primary repair tool.
 
-### Bundling
+*   **Function:** Automatically converts an "Indirect/Indexed" DjVu file into a "Bundled" format.
+*   **Why use it?** Newer MediaWiki versions no longer support unbundled DjVu files reliably. If a file displays as 0 pages or 0x0 dimensions, it requires bundling.
+*   **Process:**
+    1.  **Backup:** It first creates a ZIP backup of the original file structure (saved to the server's backup directory).
+    2.  **Convert:** It runs `djvmcvt -b` to merge all indirect page files into a single bundled `.djvu` file.
+    3.  **Remove:** It removes superflous subfiles which may be dozens, hundreds or thousand of unneeded files
+    3.  **Replace:** It replaces the original file with the new bundled version.
+    4.  **Refresh:** It executes a Docker command (if configured) to refresh the MediaWiki image metadata, instantly fixing the display on the wiki.
+
+<details>
+<summary><strong>Bundling Script Overwiew</strong></summary>
+
+Behind the scenes, the tool executes the these steps which alternatively may be generated to run as as standalone bash script
+
+```bash
+#!/bin/bash
+# 1. Create backup ZIP
+zip -j backup.zip original.djvu page_files*.djvu
+
+# 2. Convert to bundled format
+djvmcvt -b "original.djvu" "bundled_temp.djvu"
+
+# 3. Replace and cleanup
+mv "bundled_temp.djvu" "original.djvu"
+
+# 4. Trigger MediaWiki Metadata Refresh
+php maintenance/refreshImageMetadata.php --force --mime=image/vnd.djvu ...
+```
+</details>
+
+### File Status Indicators
+The interface displays the current state of the file to help you decide if bundling is necessary.
+
+| Indicator | Description |
+| :--- | :--- |
+| **Format** | Shows **Independent/Bundled** (Good) or **Indirect/Indexed** (Needs Bundling). |
+| **Pages (Doc vs Dir)** | Mismatches here indicate file corruption or detached page files. |
+| **Bundled Checkbox** | Located in the "Bundling State" card. Checked ✅ if the file is already valid. |
+
+### Debug Grid
+A detailed table listing every page within the DjVu document.
+*   **Status** (✅/❌): Indicates if specific pages are corrupt.
+*   **View/PNG:** Direct links to view specific pages or download them as PNGs for testing.
+
+
+## How to Fix a Broken DjVu
+
+1.  Navigate to the **DjVu Debug** page for the problematic file.
+2.  Check the **Format** field. If it says "Indirect/Indexed", the file requires repair.
+3.  Click the **Bundle** button ( 📦 ) in the top toolbar.
+4.  Wait for the progress notification. The tool will:
+    *   Create a backup.
+    *   Convert the file.
+    *   Reload the metadata.
+5.  Refresh the page using the **Refresh** button ( 🔄 ). The Format should now read "Bundled".
 
 ## Configuration 
 
