@@ -6,7 +6,12 @@
 - [DjVu catalog and Viewer](https://wiki.bitplan.com/index.php/djvu-viewer)
 
 # Menu
-<img width="1263" height="69" alt="grafik" src="https://github.com/user-attachments/assets/6ca9ec53-d3e9-4026-9fb3-1867ef935c6f" />
+## anyonymous
+<img width="1065" height="57" alt="grafik" src="https://github.com/user-attachments/assets/ef8ba364-7399-4b68-a746-d939f27b651f" />
+
+## logged in 
+<img width="1271" height="63" alt="grafik" src="https://github.com/user-attachments/assets/b49811d0-ee51-4b14-b466-5c86f4ad099c" />
+
 
 # Tarball browser
 <img width="1743" height="366" alt="grafik" src="https://github.com/user-attachments/assets/a4eff02e-7089-4442-a5bd-48eff20672f6" />
