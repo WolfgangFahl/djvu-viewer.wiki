@@ -25,6 +25,9 @@
 | ❓ | **Help** | Open documentation/guide |
 
 # DjVu Mediawiki issue
+DjVu files are not properly displayed any more on MediaWiki 1.39+ Wikis if the DjVu files is in indexed mode / unbundled which means it consists of multiple files that need to be loaded for display. Due to the change in the image handling API of the MediaWiki
+software this does not work any more and the preview is awkwardly displayed with 0x0 pixels.
+
 <img width="600" height="121" alt="grafik" src="https://github.com/user-attachments/assets/5c407caf-ba68-42b1-8196-cf5c9a8696ba" />
 
 see [Wikimedia phabricator #T301291](https://phabricator.wikimedia.org/T301291#11490928)
