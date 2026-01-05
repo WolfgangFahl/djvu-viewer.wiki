@@ -184,6 +184,7 @@ A detailed table listing every page within the DjVu document.
 ## Configuration 
 
 The DjVu Viewer requires several configuration paths to be set. Below is an example configuration with explanations:
+The configuration is placed in $HOME/.djvuviewer/config.yaml
 
 ### Example Configuration
 
