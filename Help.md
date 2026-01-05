@@ -1,3 +1,4 @@
+[Deutsche Hilfe](Hilfe)
 # Demos
 - [genwiki39-demo](https://genwiki39.genealogy.net/djvu-viewer/)
 - [RWTH Aachen demo](https://djvu-viewer.wikidata.dbis.rwth-aachen.de/)
