@@ -69,8 +69,8 @@ This table shows **4,788 DjVu files** stored in tarball archives. Each row is on
 |--------|---------------|---------|
 | # | Row number | 1, 2, 3... |
 | Wiki | Link to original wiki page | Blue clickable filename |
-| New | Link to view in new window | Same filename |
-| Tarball | Link to tarball location | Same filename |
+| New | Link to migration wiki | Same filename |
+| Tarball | Link to DjVu-Viewer | Same filename |
 | Debug | Magnifying glass = inspect file metadata | 🔍 |
 | Filesize | Individual file size (bytes) | 6256607 = ~6MB |
 | Pages | Number of pages in document | 1 |
