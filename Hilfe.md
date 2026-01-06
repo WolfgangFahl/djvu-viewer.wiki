@@ -45,7 +45,7 @@ siehe [Wikimedia phabricator #T301291](https://phabricator.wikimedia.org/T301291
 | 🏠 | **HOME** | Zurück zum Haupt-Dashboard |
 | ⚙️ | **SETTINGS** | App-Einstellungen und Optionen konfigurieren |
 | 👤 | **?** | Benutzerkonto-Menü oder Login-Status |
-| 📋 | **DJVU TARBALLS** | Komprimierte DjVu-Archive durchsuchen/herunterladen |
+| 📋 | **DJVU ARCHIVES** | zip/tar DjVu-Archive durchsuchen/herunterladen |
 | 🖼️ | **DJVU WIKI IMAGES** | DjVu-Bilddateiliste online vom Wiki abrufen  |
 | ⚙️ | **GITHUB** | Link zum Quellcode-Repository |
 | 💬 | **CHAT** | Am Chat/Diskussion teilnehmen |
@@ -57,10 +57,10 @@ siehe [Wikimedia phabricator #T301291](https://phabricator.wikimedia.org/T301291
 <img width="1271" height="63" alt="grafik" src="https://github.com/user-attachments/assets/b49811d0-ee51-4b14-b466-5c86f4ad099c" />
 
 
-## Tarball-Browser
+## Archiv-Browser
 <img width="1743" height="366" alt="grafik" src="https://github.com/user-attachments/assets/a4eff02e-7089-4442-a5bd-48eff20672f6" />
 
-Diese Tabelle zeigt **4.788 DjVu-Dateien**, die in Tarball-Archiven gespeichert sind. Jede Zeile steht für ein Dokument.
+Diese Tabelle zeigt **4.288 DjVu-Dateien**, die in zip/tar-Archiven gespeichert sind. Jede Zeile steht für ein Dokument.
 
 ### Spaltenreferenz
 
@@ -69,14 +69,14 @@ Diese Tabelle zeigt **4.788 DjVu-Dateien**, die in Tarball-Archiven gespeichert 
 | # | Zeilennummer | 1, 2, 3... |
 | Wiki | Link zur ursprünglichen Wiki-Seite | Blauer, anklickbarer Dateiname |
 | New | Link zur zum Migrations-Wiki | Gleicher Dateiname |
-| Tarball | Link zum DjVu-Viewer | Gleicher Dateiname |
+| Package | Link zum DjVu-Viewer | Gleicher Dateiname |
 | Debug | Lupe = Dateimetadaten untersuchen | 🔍 |
 | Filesize | Einzeldateigröße (Bytes) | 6256607 = ~6MB |
 | Pages | Anzahl der Seiten im Dokument | 1 |
 | Date | Wann die Datei erstellt wurde | 2017-04-01 |
 | Bundled | ✓ = gebündeltes DjVu, leer = indiziert | ✓ oder leer |
-| Tar_size | Größe des Tarballs, der diese Datei enthält | 70461440 = ~70MB |
-| Tar_date | Wann der Tarball erstellt wurde | 2025-02-28 |
+| Package_size | Größe des zip der tar Archives der diese Datei enthält | 70461440 = ~70MB |
+| Package_date | Wann das Archiv erstellt wurde | 2025-02-28 |
 
 - **Klicken Sie auf einen blauen Link** → DjVu-Datei ansehen/herunterladen
 - **Klicken Sie auf 🔍 (Debug)** → Detaillierte Dateiinformationen anzeigen
@@ -90,7 +90,7 @@ Eingabe von [AG-Grid Filter Optionen](https://www.ag-grid.com/javascript-data-gr
 ## WikiImages-Browser
 <img width="1345" height="289" alt="grafik" src="https://github.com/user-attachments/assets/0aa36807-1493-440b-8eb5-16d4dad4b263" />
 
-Diese Ansicht **fragt die konfigurierten MediaWiki-Wikis in Echtzeit ab**, um DjVu-Dateimetadaten direkt von deren API abzurufen. Dies unterscheidet sich von der Tarball-Archivansicht.
+Diese Ansicht **fragt die konfigurierten MediaWiki-Wikis in Echtzeit ab**, um DjVu-Dateimetadaten direkt von deren API abzurufen. Dies unterscheidet sich von der Archivansicht.
 
 ### Obere Steuerelemente
 
@@ -114,7 +114,7 @@ Fetching from MediaWiki 200/100
 | # | Zeilennummer | 1, 2, 3 |
 | Wiki | Link zur ursprünglichen Wiki-Seite | Blauer Dateinamen-Link |
 | New | Link zum Öffnen in neuem Fenster | Gleicher Dateiname |
-| Tarball | Link zum Speicherort des Tarballs | Gleicher Dateiname |
+| Package | Link zum Speicherort des zip/tar Archiv | Gleicher Dateiname |
 | Debug | 🔍 Dateimetadaten untersuchen | Lupen-Symbol |
 | Size | Dateigröße in Bytes | 5489, 838675 |
 | Pages | Anzahl der Seiten | 1 |
@@ -194,8 +194,8 @@ Der DjVu Viewer erfordert das Setzen mehrerer Konfigurationspfade. Unten sehen S
 
 ```yaml
 # wf 2026-01-02
-# Pfad zum Verzeichnis, das DjVu-Bild-Tarballs enthält
-tarball_path: /var/www/mediawiki/sites/genwiki.genealogy.net/djvu/djvu_images
+# Pfad zum Verzeichnis, das DjVu-Archive im zip/tar Format enthält
+package_path: /var/www/mediawiki/sites/genwiki.genealogy.net/djvu/djvu_images
 
 # Pfad zum MediaWiki-Bilderverzeichnis
 images_path: /var/www/mediawiki/sites/genwiki.genealogy.net/images
