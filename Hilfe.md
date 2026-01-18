@@ -223,6 +223,6 @@ container_name: genwiki39-mw
 
 # Optional: Pfad zum Log-Verzeichnis (Standard: /tmp/djvu-viewer/log im Beispielmodus)
 log_path: /home/wf/.djvuviewer/log
-
+```
 # Dokumentation
 [DjVuViewer Wiki-Dokumentation](https://wiki.bitplan.com/index.php/djvu-viewer)
